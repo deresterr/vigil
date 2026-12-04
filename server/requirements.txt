@@ -6,3 +6,6 @@ qrcode==8.2
 Pillow>=13.0.0
 python-multipart==0.0.34
 itsdangerous==2.2.0
+# FastAPI's own dependency, unpinned there (>=1.44.0): 1.46.0 changed get_logger() and every request
+# failed with a TypeError. Pinned so Dependabot proposes the next version and CI tests it first.
+opentelemetry-api==1.45.3

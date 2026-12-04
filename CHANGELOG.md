@@ -7,6 +7,19 @@ reasoning behind each design decision (D1–D30) is in [`docs/decisions.md`](doc
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-04
+
+A maintenance release: the server image is rebuilt with updated libraries and the current fixes of its Python and
+Debian base. Nothing changes in use.
+
+| | Update |
+|---|---|
+| Server | **Yes.** New image; the database does not change, and computers with any 1.x keep working with it. |
+| Children's PCs | **Not needed.** The client did not change; the 1.0.2 `vigil_setup.exe` differs only in its version number. |
+
+### Security and maintenance
+- The server runs on updated libraries (FastAPI, pyotp, python-multipart).
+
 ### Documentation
 - The threat model says that a guardian alert can be forged: it gives a false alert, never a hidden one.
 
@@ -265,7 +278,8 @@ The first public release.
 - Lock screen and installer in English or Polish, following Windows (D21).
 - No upgrade from builds before 0.8 (D23); the server's database starts from the 0.8 schema (D26).
 
-[Unreleased]: https://github.com/deresterr/vigil/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/deresterr/vigil/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/deresterr/vigil/releases/tag/v1.0.2
 [1.0.1]: https://github.com/deresterr/vigil/releases/tag/v1.0.1
 [1.0.0]: https://github.com/deresterr/vigil/releases/tag/v1.0.0
 [0.9.1]: https://github.com/deresterr/vigil/releases/tag/v0.9.1

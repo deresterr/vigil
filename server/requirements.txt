@@ -1,11 +1,11 @@
-fastapi==0.165.0
-uvicorn[standard]==0.54.0
-pyotp==2.12.2
+fastapi==0.170.2
+uvicorn[standard]==0.58.0
+pyotp==2.12.5
 argon2-cffi==25.1.0
-qrcode==8.2
+qrcode==8.3.1
 Pillow>=13.0.0
-python-multipart==0.0.34
+python-multipart==0.0.37
 itsdangerous==2.2.0
 # FastAPI's own dependency, unpinned there (>=1.44.0): 1.46.0 changed get_logger() and every request
 # failed with a TypeError. Pinned so Dependabot proposes the next version and CI tests it first.
-opentelemetry-api==1.45.3
+opentelemetry-api==1.46.2

@@ -29,11 +29,11 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.15" />
-    <PackageReference Include="System.ServiceProcess.ServiceController" Version="10.0.15" />
-    <PackageReference Include="System.Diagnostics.EventLog" Version="10.0.15" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.16" />
+    <PackageReference Include="System.ServiceProcess.ServiceController" Version="10.0.16" />
+    <PackageReference Include="System.Diagnostics.EventLog" Version="10.0.16" />
     <!-- The wizard and the menu (D22). MIT. -->
-    <PackageReference Include="Spectre.Console" Version="0.57.2" />
+    <PackageReference Include="Spectre.Console" Version="0.58.0" />
   </ItemGroup>
 
   <ItemGroup>
